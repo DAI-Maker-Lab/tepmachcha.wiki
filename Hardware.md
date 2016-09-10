@@ -1,4 +1,3 @@
-##Hardware
 The bill of materials for Tepmachcha includes:
 
 * The [**Seeeduino Stalker v3.0**](http://www.seeedstudio.com/wiki/Seeeduino-Stalker_v3) Arduino-compatible microcontroller board. The Stalker is not the most commonly available Arduino-compatible board, and to be honest, the English documentation -- while much improved over the last year -- is not perfect. But its optimization for low-power operation; inclusion of a solar battery charging circuit, real-time clock (RTC), and XBee socket; and reasonable price make it a good choice for Tepmachcha. 
