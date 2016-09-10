@@ -1,0 +1,7 @@
+##Troubleshooting
+**The FONA.** The most common sources of problems with the FONA -- as, really, with life -- involve power and timing.
+
+* *The FONA shuts itself off unexpectedly*. This may mean there is an over- or under-voltage. Make sure that there is enough power to the FONA, and not too much (for example, a USB cable is plugged in at the same time as a battery). Check your solder joints.
+* *AT commands -- including those prompted by library functions -- yield errors or do not have the expected results even though the syntax seems correct.* The FONA communicates with the cellular phone network is is connected to, and these networks are vast, mysterious, and variously configured. When something isn't working the way you expect, play with delays in your code to see if that helps. Start with very long delays and, if those work, work your way down. Long delays may mean 30 seconds or more in some cases. It's an eternity in microcontroller time, but some network functions on some networks can take that long. Also, don't assume that a configuration that works in one area will work in another area on the same network, especially if you are dealing with a very different network topology (i.e., urban vs. rural). Experiment with different timings and marvel that we have mobile phones that work at all.
+
+**RapidPro POST request returns "HTTP 400: Malformed request".** Check UUIDs, curly braces, and other json syntax.
