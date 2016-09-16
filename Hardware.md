@@ -30,8 +30,8 @@ There are many good tutorials on how to solder on the internet, including:
 ###Soldering Grove Cable to Sonar
 If necessary, cut and strip the wires from the Grove cable. The pads on the sonar are numbered 1-7, starting from the square pad. The Grove cables wires should be soldered as follows:
 
-* Yellow -> 2
-* White -> 4
+* Yellow -> 2 (goes to pin 7 on the Stalker)
+* White -> 4 (goes to pin 8 on the Stalker)
 * Red -> 6/V+
 * Black -> 7/GND
 
