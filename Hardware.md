@@ -20,6 +20,13 @@ To build Tepmachcha exactly as specified in the repository, you will need:
 	* 1 1/8" or 4mm bit for the solar panel cable
 * Duct seal, plumber's putty, or other waterproof sealant for the solar panel cable's entrance into the enclosure.
 
+###How to Solder
+There are many good tutorials on how to solder on the internet, including:
+
+* The [Sparkfun How to Solder guide](https://learn.sparkfun.com/tutorials/how-to-solder---through-hole-soldering)
+* The [Adafruit Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/tools)
+* Mitch Altman's [comic book](https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf)
+
 ###Soldering Grove Cable to Sonar
 If necessary, cut and strip the wires from the Grove cable. The pads on the sonar are numbered 1-7, starting from the square pad. The Grove cables wires should be soldered as follows:
 
@@ -40,12 +47,6 @@ Solder the pads marked P4 together, and do the same for P1, as in the photo.
 The pads marked "WIRELESS_PROGRAMMING" near the XBee socket are already connected by a thin strip of copper; it's not a bad idea to solder these together to make sure that connection is solid.
 
 ###Printed Circuit Board
-There are many good tutorials on how to solder on the internet, including:
-
-* The [Sparkfun How to Solder guide](https://learn.sparkfun.com/tutorials/how-to-solder---through-hole-soldering)
-* The [Adafruit Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/tools)
-* Mitch Altman's [comic book](https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf)
-
 All of the components used are through-hole. Some of the headers on the board are a little bit close together and so are a little tricky to solder. We have found the best order to be:
 
 1. *Solder the headers onto the FONA*. Placing the headers in a breadboard will keep them perpendicular to the board and generally make this process easier.
