@@ -40,7 +40,7 @@ If necessary, cut and strip the wires from the Grove cable. The pads on the sona
 ###Configuration Pads on Stalker
 The Seeeduino Stalker has several configuration options that can be changed by connecting pads on the bottom of the board, or severing connections already in place. (Note that these instructions are for the Stalker v3.0; other versions have different configuration options.)
 
-Solder the pads marked P4 together, and do the same for P1, as in the photo. 
+Solder the pads marked P3 together (to enable RTC interrupts -- see the [Stalker documentation](http://wiki.seeedstudio.com/wiki/Seeeduino-Stalker_v3)), and do the same for P1 (to enable control to the XBee power pin), as in the photo. 
 
 ![Connecting the P1 and P4 pads with solder](https://raw.githubusercontent.com/DAI-Maker-Lab/tepmachcha/master/photos/P1-P3_pads.JPG)
 
