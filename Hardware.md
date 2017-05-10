@@ -9,8 +9,8 @@ The bill of materials for Tepmachcha includes:
 
 The complete bill of materials is included in the repository.
 
-##Building Tepmachcha
-###Tools
+## Building Tepmachcha
+### Tools
 To build Tepmachcha exactly as specified in the repository, you will need:
 
 * A soldering iron and solder.
@@ -20,14 +20,14 @@ To build Tepmachcha exactly as specified in the repository, you will need:
 	* 1 1/8" or 4mm bit for the solar panel cable
 * Duct seal, plumber's putty, or other waterproof sealant for the solar panel cable's entrance into the enclosure.
 
-###How to Solder
+### How to Solder
 There are many good tutorials on how to solder on the internet, including:
 
 * The [Sparkfun How to Solder guide](https://learn.sparkfun.com/tutorials/how-to-solder---through-hole-soldering)
 * The [Adafruit Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/tools)
 * Mitch Altman's [comic book](https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf)
 
-###Soldering Grove Cable to Sonar
+### Soldering Grove Cable to Sonar
 If necessary, cut and strip the wires from the Grove cable. The pads on the sonar are numbered 1-7, starting from the square pad. The Grove cables wires should be soldered as follows:
 
 * Yellow -> 2 (goes to pin 7 on the Stalker)
@@ -37,7 +37,7 @@ If necessary, cut and strip the wires from the Grove cable. The pads on the sona
 
 ![Sonar with Grove cable](https://raw.githubusercontent.com/DAI-Maker-Lab/tepmachcha/master/photos/sonar_solder.JPG)
 
-###Configuration Pads on Stalker
+### Configuration Pads on Stalker
 The Seeeduino Stalker has several configuration options that can be changed by connecting pads on the bottom of the board, or severing connections already in place. (Note that these instructions are for the Stalker v3.0; other versions have different configuration options.)
 
 Solder the pads marked P3 together (to enable RTC interrupts -- see the [Stalker documentation](http://wiki.seeedstudio.com/wiki/Seeeduino-Stalker_v3)), and do the same for P1 (to enable control to the XBee power pin), as in the photo. 
@@ -46,7 +46,7 @@ Solder the pads marked P3 together (to enable RTC interrupts -- see the [Stalker
 
 The pads marked "WIRELESS_PROGRAMMING" near the XBee socket are already connected by a thin strip of copper; it's not a bad idea to solder these together to make sure that connection is solid.
 
-###Printed Circuit Board
+### Printed Circuit Board
 All of the components used are through-hole. Some of the headers on the board are a little bit close together and so are a little tricky to solder. We have found the best order to be:
 
 1. *Solder the headers onto the FONA*. Placing the headers in a breadboard will keep them perpendicular to the board and generally make this process easier.
@@ -59,12 +59,12 @@ All of the components used are through-hole. Some of the headers on the board ar
 5. *Solder the headers to the Tepmachcha board*. This will be a little tricky because the FONA doesn't leave a lot of space to work, but doing it the other way around gives you the same problem soldering in the FONA.
 6. *Solder the Grove connector to the Tepmachcha board*. Note the configuration on the silkscreen of the board. Some tape will help hold the connector perpendicular and flush to the board while you solder.
 
-###Enclosure
+### Enclosure
 You will need to drill holes in the enclosure's cover to accommodate the sonar and the GSM antenna. Use the interior mount to determine where to position the holes, keeping in mind that you will need space to place a locknut around the sonar.
 
 You'll also need a small hole in the body of the enclosure for the solar panel cable. The panel only fits on the panel mount one way, and the enclosure body fits on the panel mount one of two ways, so be sure to lay them out on the panel mount to ensure you drill on the correct corner so that the cable will reach. 
 
-###Interior Mount
+### Interior Mount
 If using the laser-cut mount, you will need to attach spacers to give the sonar clearance, as shown in the photo. The 3D-printed mount has the spacers built in. You can then attach the Stalker to the spacers or 3D-printed mount. 
 
 ![Spacers on mount](https://raw.githubusercontent.com/DAI-Maker-Lab/tepmachcha/master/photos/spacers_interior.JPG)
@@ -73,7 +73,7 @@ The battery can be attached to the laser-cut mount with zip ties. The 3D-printed
 
 Attach the mount to the enclosure cover with the heavy duty hook-and-loop fasteners.
 
-###Splicing the Solar Panel Connector
+### Splicing the Solar Panel Connector
 The solar panel terminates in a barrel connector; the Stalker expects a JST-PH 2-pin connector. You'll have to cut off the barrel connector and splice on the JST. 
 
 ![Cut the barrel connector](https://raw.githubusercontent.com/DAI-Maker-Lab/tepmachcha/master/photos/cut_barrel.JPG)
@@ -96,7 +96,7 @@ Twist the positive JST wire around the positive solar panel wire. Do the same fo
 
 Pull the heatshrink on the JST connector over the exposed wire and apply heat from a heat gun or lighter. Then pull the heatshrink from the solar panel wire over the whole assembly and apply heat again.
 
-###Mounting the Solar Panel and Enclosure
+### Mounting the Solar Panel and Enclosure
 We fabricate the solar panel mount from laser-cut 3mm polypropylene, but thick sheet metal cut from a template would work fine.
 
 Remove the black mounting screws from the solar panel and place the panel on the mount, replacing the mounting screws. It should be obvious which direction the panel fits.
@@ -107,7 +107,7 @@ Pull the solar panel wire into the enclosure and cover the outside of the hole w
 
 Plug the solar panel connector into the socket labeled "SOLAR" and the battery into the connector labeled "LIPO_BAT" and you are ready to mount!
 
-##Placement
+## Placement
 The unit should be placed on a stable platform over the river, canal, or stream you wish to monitor. Bridges are good candidates, because they enable you to get over the deepest part of the stream and thus collect data over the full range of depth. Bridges usually have posts for guard rails or other features that a harness can be fabricated to attach to without drilling. We have also fastened units to the sides of canals with a masonry drill with good results.
 
 The solar mount was designed to be mounted on the underside of a pipe, and can be turned in several different directions to accommodate the optimal solar exposure.
