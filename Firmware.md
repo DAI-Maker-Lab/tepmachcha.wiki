@@ -1,6 +1,6 @@
 The Tepmachcha code is C++ in the Arduino style, written with an emphasis on understandability rather than technical optimization. 
 
-###What Tepmachcha Does: The Long Story
+### What Tepmachcha Does: The Long Story
 On startup, Tepmachcha checks its battery voltage. If the voltage is less than 3.5V, the unit assumes that it is recovering from a shutdown due to a dead battery, and goes to sleep to give the battery an opportunity to charge. Starting the cellular module with a weak battery would probably kill the battery again, potentially trapping the unit in an infinite loop. If sleeping due to insufficient voltage, Tepmachcha will wake once per hour to check whether the voltage has crossed the threshhold.
 
 Knowing the current time allows the unit to collect data at predictable and sensible intervals (i.e., every hour on the hour; every fifteen minutes at :00, :15, :30, :45; etc.). It is also used to set the windows during which the XBee radio will be powered. So once the unit has started with sufficient voltage, it turns on the cellular module and attempts to get the current date and time from the GSM location service; failing this it will attempt to get the time from an [NTP server](https://en.wikipedia.org/wiki/Network_Time_Protocol). If either method is successful, the time is written to the RTC which will keep track of it from that point. If both methods fail, the RTC's existing settings will be retained. The code does not support daylight savings adjustments; all times are assumed to be local standard time. The GSM module is then turned off to save power.
@@ -22,7 +22,7 @@ Messages not containing a trigger string are ignored. All messages are deleted t
 
 Finally, the current time is checked against the schedule for turning the XBee radio on or off. In addition to responding to specific requests to turn this on by SMS, there is a daily window for this set in the configuration section, and the radio is left on for one hour at startup to facilitate installation. Power to the XBee is set accordingly and then the unit goes to sleep, returning to the beginning of the *loop()* when the RTC interrupt triggers.
 
-###Customizable Attributes
+### Customizable Attributes
 Attributes that should be customized for each unit or user are placed at the top -- many users can get away without looking at anything below the dashed line. The attributes you should be prepared to mess with are:
 
 * *PUBLIC_KEY*. The public key for the Phant stream you plan to publish to.
