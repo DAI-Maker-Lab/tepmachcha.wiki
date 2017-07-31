@@ -1,10 +1,10 @@
-###Won't it get stolen or vandalized?
+### Won't it get stolen or vandalized?
 We have put these up in pretty rough urban neighborhoods, well-trafficked village squares, and remote wooded areas, and never had a device stolen or intentionally destroyed. Nobody is more surprised about that than we are. There are a few suggestions we can convey for how you might enjoy similar success:
 
 * **Get local buy-in**. When you are installing the device, you can expect the whole village or neighborhood to show up to watch. This is a great opportunity to explain to local residents what the device is for and why it is important. You can also reassure them that it is not there to spy on them or for any other nefarious purpose -- we have encountered this concern. Be friendly and open and answer all their questions. Show people the first test readings so they can see exactly what they show. Give them the URL so they can keep tabs on the data. If people understand the device and why it is of benefit, they are more likely to ascribe some value to it and to keep an eye on it. Word will get around.
 * **Don't make it easy to steal**. It's a good idea for the mount to be securely fastened and difficult for a thief to remove easily (of course, that means it's harder for you to do, too). Fabricate the mount so that the device is not actually within reach of a potential thief. If someone really wants to get to it, they will, but if it's a pain and it is likely to be noticed, the transaction cost for doing so may not be worth it.
 
-###Won't animals nest in or otherwise damage it?
+### Won't animals nest in or otherwise damage it?
 Animals nesting in the cone of the sonar would indeed be a problem. We have never had this happen, but in most cases it could probably be cleared with a long stick or pole. The devices are made to withstand fairly vigorous vibration during installation, so a smack or two to dislodge an unwanted visitor, while not ideal, probably won't damage the unit.
 
 It is fairly common for the cones to get cobwebs on them when they are in place for a long time; this has not caused any noticable degradation of performance. We once had a bird nest on a unit in Honduras, but because the nest was on top, it did not create a problem for the sonar, while creating habitat for bird species. Win/win.
