@@ -1,4 +1,4 @@
-##Troubleshooting
+## Troubleshooting
 **The FONA.** The most common sources of problems with the FONA -- as, really, with life -- involve power and timing.
 
 * *The FONA shuts itself off unexpectedly*. This may mean there is an over- or under-voltage. Make sure that there is enough power to the FONA, and not too much (for example, a USB cable is plugged in at the same time as a battery). Check your solder joints.
